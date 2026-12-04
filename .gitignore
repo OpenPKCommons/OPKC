@@ -23,3 +23,9 @@ db.sqlite3
 
 # Staged (unpublished) ingestion output — see output/README.md
 output/combined_cleaned_data_staged.csv
+
+# SSH keys — never commit
+gitlabkey
+gitlabkey.pub
+id_rsa*
+id_ed25519*
